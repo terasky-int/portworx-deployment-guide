@@ -1,1 +1,13 @@
 conv.md
+CLAUDE.md
+
+# local-only working files
+PROGRESS.md
+Docs/baremetal-openshift-airgapped-v3.7.md
+Docs/airgap-openshift-lab-simulation-v3.7.md
+Docs/airgap-openshift-baremetal-recommendations.md
+Docs/portworx-3.7-openshift-baremetal-airgap-install-guide.docx
+
+# OS / editor junk
+.DS_Store
+~$*
